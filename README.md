@@ -80,3 +80,5 @@ Want to make it your own?
 *Built with ❤️ by [Samir Sengupta](https://github.com/SamirSengupta)*
 
 
+
+Project write-up: https://www.samcodeman.com/work/prometheusai
